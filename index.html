@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pongsakorn Wanpen - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: 0, transform: 'translateY(30px)' },
+                            '100%': { opacity: 1, transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .animate-on-scroll { opacity: 0; }
+        /* ซ่อน Scrollbar ของ Slider เพื่อความสวยงาม */
+        .carousel-track::-webkit-scrollbar { display: none; }
+        .carousel-track { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <nav class="fixed w-full bg-white/90 backdrop-blur-sm shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="text-xl font-bold text-blue-700">PW.</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-600 hover:text-blue-600 transition font-medium">Home</a>
+                    <a href="#experience" class="text-gray-600 hover:text-blue-600 transition font-medium">Experience</a>
+                    <a href="#education" class="text-gray-600 hover:text-blue-600 transition font-medium">Education</a>
+                    <a href="#portfolio" class="text-gray-600 hover:text-blue-600 transition font-medium">Portfolio</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12 min-h-[80vh]">
+        <div class="w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden shadow-xl border-4 border-white flex-shrink-0 animate-fade-in-up">
+            <img src="./S__35774556.jpg" onerror="this.src='https://placehold.co/400x400/1e3a8a/white?text=Profile+Pic'" alt="Pongsakorn Wanpen" class="w-full h-full object-cover">
+        </div>
+        <div class="text-center md:text-left opacity-0 [animation:fadeInUp_0.8s_ease-out_0.3s_forwards]">
+            <h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-4">PONGSAKORN WANPEN</h1>
+            <h2 class="text-2xl font-medium text-blue-600 mb-6">Electrical Engineering</h2>
+            <div class="flex flex-col md:flex-row gap-4 text-gray-600 mb-8">
+                <span class="flex items-center justify-center md:justify-start gap-2">
+                    📍 PhetKasem 69, BangKhae, Bangkok
+                </span>
+                <span class="flex items-center justify-center md:justify-start gap-2">
+                    📞 +66 645734181
+                </span>
+                <span class="flex items-center justify-center md:justify-start gap-2">
+                    ✉️ pw.pongsakorn45@gmail.com
+                </span>
+            </div>
+            <a href="#portfolio" class="inline-block bg-blue-600 text-white px-8 py-3 rounded-full font-medium hover:bg-blue-700 hover:shadow-lg hover:-translate-y-1 transition duration-300">
+                View My Work
+            </a>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-slate-900 mb-8 border-l-4 border-blue-600 pl-4">Area of Experience</h2>
+            <div class="flex flex-wrap gap-3">
+                <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-medium hover:bg-blue-100 transition cursor-default">Project Scheduling & Milestone Tracking</span>
+                <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-medium hover:bg-blue-100 transition cursor-default">Contractor & Workforce Management</span>
+                <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-medium hover:bg-blue-100 transition cursor-default">Progress Payment & PR Process</span>
+                <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-medium hover:bg-blue-100 transition cursor-default">Shop Drawing & As-Built Verification</span>
+                <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-medium hover:bg-blue-100 transition cursor-default">Risk Management & Safety Compliance</span>
+                <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-medium hover:bg-blue-100 transition cursor-default">Construction Site Coordination</span>
+                <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-medium hover:bg-blue-100 transition cursor-default">Testing & Commissioning</span>
+                <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-medium hover:bg-blue-100 transition cursor-default">Technical Troubleshooting</span>
+                <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-medium hover:bg-blue-100 transition cursor-default">Electrical Installation & Wiring</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-16 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-slate-900 mb-8 border-l-4 border-blue-600 pl-4">Work Experience</h2>
+            
+            <div class="space-y-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition duration-300">
+                    <div class="flex flex-col md:flex-row justify-between mb-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-900">Supervisor (Electrical)</h3>
+                            <h4 class="text-lg text-blue-600">South Engineering & Technology Co., Ltd.</h4>
+                            <p class="text-sm text-gray-500 font-medium">(Main Contractor for HPC & EGAT Projects)</p>
+                        </div>
+                        <div class="mt-2 md:mt-0 text-gray-500 font-medium bg-gray-100 px-4 py-1 rounded-full h-fit">
+                            Jun 2023 - Present
+                        </div>
+                    </div>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2 mt-4">
+                        <li>Supervised large-scale electrical installations for power plant and industrial projects.</li>
+                        <li>Managed on-site operations, coordinating with technicians and subcontractors.</li>
+                        <li>Led troubleshooting and resolved electrical, control, and network-related issues.</li>
+                        <li>Designed and planned electrical systems including power distribution, lighting, and control.</li>
+                        <li>Supervised installation, testing, and commissioning of MV equipment (6.6kV - 24kV).</li>
+                        <li>Coordinated installation of CCTV cameras and DVR/NVR systems across project sites.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition duration-300">
+                    <div class="flex flex-col md:flex-row justify-between mb-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-900">Foreman (Electrical)</h3>
+                            <h4 class="text-lg text-blue-600">Maglight Engineering co.,ltd</h4>
+                        </div>
+                        <div class="mt-2 md:mt-0 text-gray-500 font-medium bg-gray-100 px-4 py-1 rounded-full h-fit">
+                            Jul 2022 - May 2023
+                        </div>
+                    </div>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2 mt-4">
+                        <li>Performed preventive maintenance (PM) to minimize system downtime.</li>
+                        <li>Interpreted electrical drawings and executed work in accordance with specifications.</li>
+                        <li>Installed and wired electrical systems in industrial environments, including MDB, DB.</li>
+                        <li>Conducted system inspection, testing, and commissioning prior to operation.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-3xl font-bold text-slate-900 mb-8 border-l-4 border-blue-600 pl-4">Education</h2>
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                    <h3 class="text-xl font-bold text-slate-900">Bachelor of Engineering (B.Eng.)</h3>
+                    <p class="text-blue-600 font-medium">Electrical Engineering</p>
+                    <p class="text-gray-700 mt-2 font-medium">Southeast Asia University (SAU)</p>
+                    <p class="text-gray-500 text-sm mb-4">Aug 2024 - Present (Expected Graduation: 2028)</p>
+                    <ul class="list-disc list-inside text-gray-600 space-y-1 text-sm">
+                        <li>Current Status: 3rd Year Student</li>
+                        <li>Key Focus: Bridging 4 years of field experience with advanced engineering theory.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="text-3xl font-bold text-slate-900 mb-8 border-l-4 border-blue-600 pl-4">Technical Skills</h2>
+                <div class="space-y-4">
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+                        <h4 class="font-bold text-slate-800">Engineering Simulation & Design</h4>
+                        <p class="text-gray-600 text-sm">AutoCAD, LTspice</p>
+                    </div>
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+                        <h4 class="font-bold text-slate-800">Testing & Commissioning</h4>
+                        <p class="text-gray-600 text-sm">Megger, Hi-Pot, Multimeter, System Testing (LV/MV)</p>
+                    </div>
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+                        <h4 class="font-bold text-slate-800">CCTV & Communication Systems</h4>
+                        <p class="text-gray-600 text-sm">DVR/NVR Installation, Network Troubleshooting, Fiber Optic Splicing</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-16 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold mb-2 border-l-4 border-blue-500 pl-4">My Works / Portfolio</h2>
+            <p class="text-gray-400 mb-10">Gallery of recent field work and electrical projects.</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <div class="group relative overflow-hidden rounded-2xl bg-slate-800 shadow-lg carousel-container h-64 md:h-72">
+                    <div class="flex h-full transition-transform duration-500 ease-in-out carousel-track">
+                        <img src="./electrical wiring/1.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+1'" class="w-full h-full object-cover flex-shrink-0" alt="Image 1">
+                        <img src="./electrical wiring/2.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+2'" class="w-full h-full object-cover flex-shrink-0" alt="Image 2">
+                        <img src="./electrical wiring/3.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+3'" class="w-full h-full object-cover flex-shrink-0" alt="Image 3">
+                        <img src="./electrical wiring/4.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+4'" class="w-full h-full object-cover flex-shrink-0" alt="Image 4">
+                        <img src="./electrical wiring/5.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+5'" class="w-full h-full object-cover flex-shrink-0" alt="Image 5">
+                        <img src="./electrical wiring/6.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+6'" class="w-full h-full object-cover flex-shrink-0" alt="Image 6">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-90 pointer-events-none"></div>
+                    <div class="absolute bottom-0 left-0 p-6 pointer-events-none w-full">
+                        <h3 class="text-xl font-bold text-white drop-shadow-md">Electrical Wiring</h3>
+                    </div>
+                    <button class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 prev-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg></button>
+                    <button class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 next-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></button>
+                    <div class="absolute top-3 right-3 bg-black/60 text-white text-xs font-medium px-3 py-1 rounded-full slide-counter z-10 backdrop-blur-sm border border-white/20"></div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-2xl bg-slate-800 shadow-lg carousel-container h-64 md:h-72">
+                    <div class="flex h-full transition-transform duration-500 ease-in-out carousel-track">
+                        <img src="./Performed electrical cable replacement and testing/1.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+1'" class="w-full h-full object-cover flex-shrink-0" alt="Image 1">
+                        <img src="./Performed electrical cable replacement and testing/2.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+2'" class="w-full h-full object-cover flex-shrink-0" alt="Image 2">
+                        <img src="./Performed electrical cable replacement and testing/3.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+3'" class="w-full h-full object-cover flex-shrink-0" alt="Image 3">
+                        <img src="./Performed electrical cable replacement and testing/4.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+4'" class="w-full h-full object-cover flex-shrink-0" alt="Image 4">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-90 pointer-events-none"></div>
+                    <div class="absolute bottom-0 left-0 p-6 pointer-events-none w-full">
+                        <h3 class="text-xl font-bold text-white drop-shadow-md">Cable Replacement & Testing</h3>
+                    </div>
+                    <button class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 prev-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg></button>
+                    <button class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 next-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></button>
+                    <div class="absolute top-3 right-3 bg-black/60 text-white text-xs font-medium px-3 py-1 rounded-full slide-counter z-10 backdrop-blur-sm border border-white/20"></div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-2xl bg-slate-800 shadow-lg carousel-container h-64 md:h-72">
+                    <div class="flex h-full transition-transform duration-500 ease-in-out carousel-track">
+                        <img src="./Performed electrical conduit installation/1.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+1'" class="w-full h-full object-cover flex-shrink-0" alt="Image 1">
+                        <img src="./Performed electrical conduit installation/2.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+2'" class="w-full h-full object-cover flex-shrink-0" alt="Image 2">
+                        <img src="./Performed electrical conduit installation/3.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+3'" class="w-full h-full object-cover flex-shrink-0" alt="Image 3">
+                        <img src="./Performed electrical conduit installation/4.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+4'" class="w-full h-full object-cover flex-shrink-0" alt="Image 4">
+                        <img src="./Performed electrical conduit installation/5.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+5'" class="w-full h-full object-cover flex-shrink-0" alt="Image 5">
+                        <img src="./Performed electrical conduit installation/6.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+6'" class="w-full h-full object-cover flex-shrink-0" alt="Image 6">
+                        <img src="./Performed electrical conduit installation/7.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+7'" class="w-full h-full object-cover flex-shrink-0" alt="Image 7">
+                        <img src="./Performed electrical conduit installation/8.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+8'" class="w-full h-full object-cover flex-shrink-0" alt="Image 8">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-90 pointer-events-none"></div>
+                    <div class="absolute bottom-0 left-0 p-6 pointer-events-none w-full">
+                        <h3 class="text-xl font-bold text-white drop-shadow-md">Conduit Installation</h3>
+                    </div>
+                    <button class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 prev-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg></button>
+                    <button class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 next-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></button>
+                    <div class="absolute top-3 right-3 bg-black/60 text-white text-xs font-medium px-3 py-1 rounded-full slide-counter z-10 backdrop-blur-sm border border-white/20"></div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-2xl bg-slate-800 shadow-lg carousel-container h-64 md:h-72">
+                    <div class="flex h-full transition-transform duration-500 ease-in-out carousel-track">
+                        <img src="./Performed valve replacement including system/1.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+1'" class="w-full h-full object-cover flex-shrink-0" alt="Image 1">
+                        <img src="./Performed valve replacement including system/2.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+2'" class="w-full h-full object-cover flex-shrink-0" alt="Image 2">
+                        <img src="./Performed valve replacement including system/3.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+3'" class="w-full h-full object-cover flex-shrink-0" alt="Image 3">
+                        <img src="./Performed valve replacement including system/4.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+4'" class="w-full h-full object-cover flex-shrink-0" alt="Image 4">
+                        <img src="./Performed valve replacement including system/5.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+5'" class="w-full h-full object-cover flex-shrink-0" alt="Image 5">
+                        <img src="./Performed valve replacement including system/6.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+6'" class="w-full h-full object-cover flex-shrink-0" alt="Image 6">
+                        <img src="./Performed valve replacement including system/7.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+7'" class="w-full h-full object-cover flex-shrink-0" alt="Image 7">
+                        <img src="./Performed valve replacement including system/8.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+8'" class="w-full h-full object-cover flex-shrink-0" alt="Image 8">
+                        <img src="./Performed valve replacement including system/9.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+9'" class="w-full h-full object-cover flex-shrink-0" alt="Image 9">
+                        <img src="./Performed valve replacement including system/10.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+10'" class="w-full h-full object-cover flex-shrink-0" alt="Image 10">
+                        <img src="./Performed valve replacement including system/11.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+11'" class="w-full h-full object-cover flex-shrink-0" alt="Image 11">
+                        <img src="./Performed valve replacement including system/12.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+12'" class="w-full h-full object-cover flex-shrink-0" alt="Image 12">
+                        <img src="./Performed valve replacement including system/13.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+13'" class="w-full h-full object-cover flex-shrink-0" alt="Image 13">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-90 pointer-events-none"></div>
+                    <div class="absolute bottom-0 left-0 p-6 pointer-events-none w-full">
+                        <h3 class="text-xl font-bold text-white drop-shadow-md">Valve Replacement System</h3>
+                    </div>
+                    <button class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 prev-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg></button>
+                    <button class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 next-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></button>
+                    <div class="absolute top-3 right-3 bg-black/60 text-white text-xs font-medium px-3 py-1 rounded-full slide-counter z-10 backdrop-blur-sm border border-white/20"></div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-2xl bg-slate-800 shadow-lg carousel-container h-64 md:h-72">
+                    <div class="flex h-full transition-transform duration-500 ease-in-out carousel-track">
+                        <img src="./Work Subject  10.5 Kv power Cable/1.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+1'" class="w-full h-full object-cover flex-shrink-0" alt="Image 1">
+                        <img src="./Work Subject  10.5 Kv power Cable/2.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+2'" class="w-full h-full object-cover flex-shrink-0" alt="Image 2">
+                        <img src="./Work Subject  10.5 Kv power Cable/3.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+3'" class="w-full h-full object-cover flex-shrink-0" alt="Image 3">
+                        <img src="./Work Subject  10.5 Kv power Cable/4.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+4'" class="w-full h-full object-cover flex-shrink-0" alt="Image 4">
+                        <img src="./Work Subject  10.5 Kv power Cable/5.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+5'" class="w-full h-full object-cover flex-shrink-0" alt="Image 5">
+                        <img src="./Work Subject  10.5 Kv power Cable/6.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+6'" class="w-full h-full object-cover flex-shrink-0" alt="Image 6">
+                        <img src="./Work Subject  10.5 Kv power Cable/7.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+7'" class="w-full h-full object-cover flex-shrink-0" alt="Image 7">
+                        <img src="./Work Subject  10.5 Kv power Cable/8.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+8'" class="w-full h-full object-cover flex-shrink-0" alt="Image 8">
+                        <img src="./Work Subject  10.5 Kv power Cable/9.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+9'" class="w-full h-full object-cover flex-shrink-0" alt="Image 9">
+                        <img src="./Work Subject  10.5 Kv power Cable/10.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+10'" class="w-full h-full object-cover flex-shrink-0" alt="Image 10">
+                        <img src="./Work Subject  10.5 Kv power Cable/11.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+11'" class="w-full h-full object-cover flex-shrink-0" alt="Image 11">
+                        <img src="./Work Subject  10.5 Kv power Cable/12.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+12'" class="w-full h-full object-cover flex-shrink-0" alt="Image 12">
+                        <img src="./Work Subject  10.5 Kv power Cable/13.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+13'" class="w-full h-full object-cover flex-shrink-0" alt="Image 13">
+                        <img src="./Work Subject  10.5 Kv power Cable/14.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+14'" class="w-full h-full object-cover flex-shrink-0" alt="Image 14">
+                        <img src="./Work Subject  10.5 Kv power Cable/15.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+15'" class="w-full h-full object-cover flex-shrink-0" alt="Image 15">
+                        <img src="./Work Subject  10.5 Kv power Cable/16.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+16'" class="w-full h-full object-cover flex-shrink-0" alt="Image 16">
+                        <img src="./Work Subject  10.5 Kv power Cable/17.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+17'" class="w-full h-full object-cover flex-shrink-0" alt="Image 17">
+                        <img src="./Work Subject  10.5 Kv power Cable/18.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+18'" class="w-full h-full object-cover flex-shrink-0" alt="Image 18">
+                        <img src="./Work Subject  10.5 Kv power Cable/19.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+19'" class="w-full h-full object-cover flex-shrink-0" alt="Image 19">
+                        <img src="./Work Subject  10.5 Kv power Cable/20.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+20'" class="w-full h-full object-cover flex-shrink-0" alt="Image 20">
+                        <img src="./Work Subject  10.5 Kv power Cable/21.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+21'" class="w-full h-full object-cover flex-shrink-0" alt="Image 21">
+                        <img src="./Work Subject  10.5 Kv power Cable/22.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+22'" class="w-full h-full object-cover flex-shrink-0" alt="Image 22">
+                        <img src="./Work Subject  10.5 Kv power Cable/23.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+23'" class="w-full h-full object-cover flex-shrink-0" alt="Image 23">
+                        <img src="./Work Subject  10.5 Kv power Cable/24.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+24'" class="w-full h-full object-cover flex-shrink-0" alt="Image 24">
+                        <img src="./Work Subject  10.5 Kv power Cable/25.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+25'" class="w-full h-full object-cover flex-shrink-0" alt="Image 25">
+                        <img src="./Work Subject  10.5 Kv power Cable/26.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+26'" class="w-full h-full object-cover flex-shrink-0" alt="Image 26">
+                        <img src="./Work Subject  10.5 Kv power Cable/27.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+27'" class="w-full h-full object-cover flex-shrink-0" alt="Image 27">
+                        <img src="./Work Subject  10.5 Kv power Cable/28.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+28'" class="w-full h-full object-cover flex-shrink-0" alt="Image 28">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-90 pointer-events-none"></div>
+                    <div class="absolute bottom-0 left-0 p-6 pointer-events-none w-full">
+                        <h3 class="text-xl font-bold text-white drop-shadow-md">10.5 kV Power Cable</h3>
+                    </div>
+                    <button class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 prev-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg></button>
+                    <button class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 next-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></button>
+                    <div class="absolute top-3 right-3 bg-black/60 text-white text-xs font-medium px-3 py-1 rounded-full slide-counter z-10 backdrop-blur-sm border border-white/20"></div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-2xl bg-slate-800 shadow-lg carousel-container h-64 md:h-72">
+                    <div class="flex h-full transition-transform duration-500 ease-in-out carousel-track">
+                        <img src="./Work subject  Additional test switch for protecti/1.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+1'" class="w-full h-full object-cover flex-shrink-0" alt="Image 1">
+                        <img src="./Work subject  Additional test switch for protecti/2.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+2'" class="w-full h-full object-cover flex-shrink-0" alt="Image 2">
+                        <img src="./Work subject  Additional test switch for protecti/3.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+3'" class="w-full h-full object-cover flex-shrink-0" alt="Image 3">
+                        <img src="./Work subject  Additional test switch for protecti/4.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+4'" class="w-full h-full object-cover flex-shrink-0" alt="Image 4">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-90 pointer-events-none"></div>
+                    <div class="absolute bottom-0 left-0 p-6 pointer-events-none w-full">
+                        <h3 class="text-xl font-bold text-white drop-shadow-md">Additional Test Switch</h3>
+                    </div>
+                    <button class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 prev-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg></button>
+                    <button class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 next-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></button>
+                    <div class="absolute top-3 right-3 bg-black/60 text-white text-xs font-medium px-3 py-1 rounded-full slide-counter z-10 backdrop-blur-sm border border-white/20"></div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-2xl bg-slate-800 shadow-lg carousel-container h-64 md:h-72">
+                    <div class="flex h-full transition-transform duration-500 ease-in-out carousel-track">
+                        <img src="./Work Subject  CCTV Improvement/1.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+1'" class="w-full h-full object-cover flex-shrink-0" alt="Image 1">
+                        <img src="./Work Subject  CCTV Improvement/2.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+2'" class="w-full h-full object-cover flex-shrink-0" alt="Image 2">
+                        <img src="./Work Subject  CCTV Improvement/3.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+3'" class="w-full h-full object-cover flex-shrink-0" alt="Image 3">
+                        <img src="./Work Subject  CCTV Improvement/4.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+4'" class="w-full h-full object-cover flex-shrink-0" alt="Image 4">
+                        <img src="./Work Subject  CCTV Improvement/5.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+5'" class="w-full h-full object-cover flex-shrink-0" alt="Image 5">
+                        <img src="./Work Subject  CCTV Improvement/6.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+6'" class="w-full h-full object-cover flex-shrink-0" alt="Image 6">
+                        <img src="./Work Subject  CCTV Improvement/7.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+7'" class="w-full h-full object-cover flex-shrink-0" alt="Image 7">
+                        <img src="./Work Subject  CCTV Improvement/8.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+8'" class="w-full h-full object-cover flex-shrink-0" alt="Image 8">
+                        <img src="./Work Subject  CCTV Improvement/9.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+9'" class="w-full h-full object-cover flex-shrink-0" alt="Image 9">
+                        <img src="./Work Subject  CCTV Improvement/10.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+10'" class="w-full h-full object-cover flex-shrink-0" alt="Image 10">
+                        <img src="./Work Subject  CCTV Improvement/11.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+11'" class="w-full h-full object-cover flex-shrink-0" alt="Image 11">
+                        <img src="./Work Subject  CCTV Improvement/12.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+12'" class="w-full h-full object-cover flex-shrink-0" alt="Image 12">
+                        <img src="./Work Subject  CCTV Improvement/13.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+13'" class="w-full h-full object-cover flex-shrink-0" alt="Image 13">
+                        <img src="./Work Subject  CCTV Improvement/14.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+14'" class="w-full h-full object-cover flex-shrink-0" alt="Image 14">
+                        <img src="./Work Subject  CCTV Improvement/15.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+15'" class="w-full h-full object-cover flex-shrink-0" alt="Image 15">
+                        <img src="./Work Subject  CCTV Improvement/16.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+16'" class="w-full h-full object-cover flex-shrink-0" alt="Image 16">
+                        <img src="./Work Subject  CCTV Improvement/17.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+17'" class="w-full h-full object-cover flex-shrink-0" alt="Image 17">
+                        <img src="./Work Subject  CCTV Improvement/18.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+18'" class="w-full h-full object-cover flex-shrink-0" alt="Image 18">
+                        <img src="./Work Subject  CCTV Improvement/19.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+19'" class="w-full h-full object-cover flex-shrink-0" alt="Image 19">
+                        <img src="./Work Subject  CCTV Improvement/20.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+20'" class="w-full h-full object-cover flex-shrink-0" alt="Image 20">
+                        <img src="./Work Subject  CCTV Improvement/21.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+21'" class="w-full h-full object-cover flex-shrink-0" alt="Image 21">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-90 pointer-events-none"></div>
+                    <div class="absolute bottom-0 left-0 p-6 pointer-events-none w-full">
+                        <h3 class="text-xl font-bold text-white drop-shadow-md">CCTV Improvement</h3>
+                    </div>
+                    <button class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 prev-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg></button>
+                    <button class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 next-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></button>
+                    <div class="absolute top-3 right-3 bg-black/60 text-white text-xs font-medium px-3 py-1 rounded-full slide-counter z-10 backdrop-blur-sm border border-white/20"></div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-2xl bg-slate-800 shadow-lg carousel-container h-64 md:h-72">
+                    <div class="flex h-full transition-transform duration-500 ease-in-out carousel-track">
+                        <img src="./Work subject BFPTD instruments cable temperature/1.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+1'" class="w-full h-full object-cover flex-shrink-0" alt="Image 1">
+                        <img src="./Work subject BFPTD instruments cable temperature/2.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+2'" class="w-full h-full object-cover flex-shrink-0" alt="Image 2">
+                        <img src="./Work subject BFPTD instruments cable temperature/3.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+3'" class="w-full h-full object-cover flex-shrink-0" alt="Image 3">
+                        <img src="./Work subject BFPTD instruments cable temperature/4.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+4'" class="w-full h-full object-cover flex-shrink-0" alt="Image 4">
+                        <img src="./Work subject BFPTD instruments cable temperature/5.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+5'" class="w-full h-full object-cover flex-shrink-0" alt="Image 5">
+                        <img src="./Work subject BFPTD instruments cable temperature/6.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+6'" class="w-full h-full object-cover flex-shrink-0" alt="Image 6">
+                        <img src="./Work subject BFPTD instruments cable temperature/7.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+7'" class="w-full h-full object-cover flex-shrink-0" alt="Image 7">
+                        <img src="./Work subject BFPTD instruments cable temperature/8.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+8'" class="w-full h-full object-cover flex-shrink-0" alt="Image 8">
+                        <img src="./Work subject BFPTD instruments cable temperature/9.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+9'" class="w-full h-full object-cover flex-shrink-0" alt="Image 9">
+                        <img src="./Work subject BFPTD instruments cable temperature/10.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+10'" class="w-full h-full object-cover flex-shrink-0" alt="Image 10">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-90 pointer-events-none"></div>
+                    <div class="absolute bottom-0 left-0 p-6 pointer-events-none w-full">
+                        <h3 class="text-xl font-bold text-white drop-shadow-md">BFPTD Instruments Cable</h3>
+                    </div>
+                    <button class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 prev-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg></button>
+                    <button class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 next-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></button>
+                    <div class="absolute top-3 right-3 bg-black/60 text-white text-xs font-medium px-3 py-1 rounded-full slide-counter z-10 backdrop-blur-sm border border-white/20"></div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-2xl bg-slate-800 shadow-lg carousel-container h-64 md:h-72">
+                    <div class="flex h-full transition-transform duration-500 ease-in-out carousel-track">
+                        <img src="./Work subject temporary the power cable/1.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+1'" class="w-full h-full object-cover flex-shrink-0" alt="Image 1">
+                        <img src="./Work subject temporary the power cable/2.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+2'" class="w-full h-full object-cover flex-shrink-0" alt="Image 2">
+                        <img src="./Work subject temporary the power cable/3.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+3'" class="w-full h-full object-cover flex-shrink-0" alt="Image 3">
+                        <img src="./Work subject temporary the power cable/4.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+4'" class="w-full h-full object-cover flex-shrink-0" alt="Image 4">
+                        <img src="./Work subject temporary the power cable/5.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+5'" class="w-full h-full object-cover flex-shrink-0" alt="Image 5">
+                        <img src="./Work subject temporary the power cable/6.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+6'" class="w-full h-full object-cover flex-shrink-0" alt="Image 6">
+                        <img src="./Work subject temporary the power cable/7.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+7'" class="w-full h-full object-cover flex-shrink-0" alt="Image 7">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-90 pointer-events-none"></div>
+                    <div class="absolute bottom-0 left-0 p-6 pointer-events-none w-full">
+                        <h3 class="text-xl font-bold text-white drop-shadow-md">Temporary Power Cable</h3>
+                    </div>
+                    <button class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 prev-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg></button>
+                    <button class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 next-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></button>
+                    <div class="absolute top-3 right-3 bg-black/60 text-white text-xs font-medium px-3 py-1 rounded-full slide-counter z-10 backdrop-blur-sm border border-white/20"></div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-2xl bg-slate-800 shadow-lg carousel-container h-64 md:h-72">
+                    <div class="flex h-full transition-transform duration-500 ease-in-out carousel-track">
+                        <img src="./Work subjectImprove the electrical/1.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+1'" class="w-full h-full object-cover flex-shrink-0" alt="Image 1">
+                        <img src="./Work subjectImprove the electrical/2.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+2'" class="w-full h-full object-cover flex-shrink-0" alt="Image 2">
+                        <img src="./Work subjectImprove the electrical/3.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+3'" class="w-full h-full object-cover flex-shrink-0" alt="Image 3">
+                        <img src="./Work subjectImprove the electrical/4.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+4'" class="w-full h-full object-cover flex-shrink-0" alt="Image 4">
+                        <img src="./Work subjectImprove the electrical/5.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+5'" class="w-full h-full object-cover flex-shrink-0" alt="Image 5">
+                        <img src="./Work subjectImprove the electrical/6.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+6'" class="w-full h-full object-cover flex-shrink-0" alt="Image 6">
+                        <img src="./Work subjectImprove the electrical/7.jpg" onerror="this.src='https://placehold.co/600x400/334155/white?text=Img+7'" class="w-full h-full object-cover flex-shrink-0" alt="Image 7">
+                        <img src="./Work subjectImprove the electrical/8.jpg" onerror="this.src='https://placehold.co/600x400/475569/white?text=Img+8'" class="w-full h-full object-cover flex-shrink-0" alt="Image 8">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-90 pointer-events-none"></div>
+                    <div class="absolute bottom-0 left-0 p-6 pointer-events-none w-full">
+                        <h3 class="text-xl font-bold text-white drop-shadow-md">Improve Electrical</h3>
+                    </div>
+                    <button class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 prev-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg></button>
+                    <button class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 next-btn z-10"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></button>
+                    <div class="absolute top-3 right-3 bg-black/60 text-white text-xs font-medium px-3 py-1 rounded-full slide-counter z-10 backdrop-blur-sm border border-white/20"></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-gray-400 py-8 text-center">
+        <p>© 2026 Pongsakorn Wanpen. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // 1. Scroll Animation Observer
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-fade-in-up');
+                        entry.target.classList.remove('opacity-0');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('section').forEach((section) => {
+                section.classList.add('opacity-0');
+                observer.observe(section);
+            });
+
+            // 2. Carousel / Slider Logic
+            const carousels = document.querySelectorAll('.carousel-container');
+
+            carousels.forEach(container => {
+                const track = container.querySelector('.carousel-track');
+                const images = track.querySelectorAll('img');
+                const prevBtn = container.querySelector('.prev-btn');
+                const nextBtn = container.querySelector('.next-btn');
+                const counter = container.querySelector('.slide-counter');
+                
+                let currentIndex = 0;
+                const totalImages = images.length;
+
+                // ถ้ามีรูปเดียว หรือไม่มีรูป ไม่ต้องแสดงปุ่มเลื่อนและตัวเลข
+                if (totalImages <= 1) {
+                    if(prevBtn) prevBtn.style.display = 'none';
+                    if(nextBtn) nextBtn.style.display = 'none';
+                    if(counter) counter.style.display = 'none';
+                    return;
+                }
+
+                // ฟังก์ชันอัปเดตการเลื่อนภาพและตัวเลข
+                const updateCarousel = () => {
+                    track.style.transform = `translateX(-${currentIndex * 100}%)`;
+                    if (counter) {
+                        counter.textContent = `${currentIndex + 1} / ${totalImages}`;
+                    }
+                };
+
+                // เลื่อนขวา
+                nextBtn.addEventListener('click', (e) => {
+                    e.preventDefault(); // ป้องกันการรีเฟรชหรือเลื่อนหน้าจอ
+                    currentIndex = (currentIndex + 1) % totalImages;
+                    updateCarousel();
+                });
+
+                // เลื่อนซ้าย
+                prevBtn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    currentIndex = (currentIndex - 1 + totalImages) % totalImages;
+                    updateCarousel();
+                });
+
+                // Set ค่าเริ่มต้นตอนโหลดหน้าเว็บ
+                updateCarousel();
+            });
+        });
+    </script>
+</body>
+</html>
